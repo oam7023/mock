@@ -13,3 +13,4 @@ def triangle_type_checker():
 def main():
     triangle_type_checker()
 main()
+
